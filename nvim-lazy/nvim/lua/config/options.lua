@@ -29,7 +29,7 @@ vim.opt.incsearch = true
 vim.opt.signcolumn = "yes"
 vim.opt.laststatus = 3
 vim.diagnostic.config({
-    underline = false,
+	underline = false,
 })
 
 vim.opt.completeopt = "menu,menuone,noselect"
@@ -74,4 +74,8 @@ vim.g.rustaceanvim = {
 }
 
 -- tidal
-vim.cmd("autocmd BufRead,BufNewFile *.tidal set filetype=haskell")
+vim.filetype.add({
+	extension = {
+		["tidal"] = "tidal",
+	},
+})

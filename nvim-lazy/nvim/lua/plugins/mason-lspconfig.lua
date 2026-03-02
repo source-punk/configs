@@ -9,6 +9,7 @@ return {
 			automatic_enable = {
 				exclude = {
 					"rust_analyzer",
+					"haskell-language-server",
 				},
 			},
 		}

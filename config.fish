@@ -2,7 +2,6 @@ if status is-interactive
 
 set fish_greeting
 set fish_color_valid_path
-set -q GHCUP_INSTALL_BASE_PREFIX[1]; or set GHCUP_INSTALL_BASE_PREFIX $HOME ; set -gx PATH $HOME/.cabal/bin $PATH /Users/gagandeep/.ghcup/bin # ghcup-env
 
 function fish_user_key_bindings
   fish_default_key_bindings
@@ -25,6 +24,12 @@ end
 
 export PATH="$PATH:$HOME/sdk/depot_tools"
 
+alias ht="hoogle --count=20 +tidal"
+alias hti="hoogle --count=20 --info +tidal"
+alias cr="cargo run"
+alias crr="cargo run --release"
+alias gu="gitui"
+alias du="dust"
 alias grep="rg"
 alias bat="bat --paging=never"
 alias l="eza -l"
@@ -40,6 +45,7 @@ alias f="yazi"
 alias o="fzf"
 alias cloc="tokei"
 alias prodtoken="aws secretsmanager get-secret-value --secret-id prod/gagan/admin-token | jq -r '.SecretString' | jq -r '.token'"
+alias cmatrix="rusty-rain -C 0,139,139 -H 255,255,255 -g jap -s"
 
 export MANPAGER="less -s -M +Gg"
 export LESS="--RAW-CONTROL-CHARS"
@@ -47,7 +53,9 @@ export PATH="$HOME/.poetry/bin:$PATH"
 export PATH="$PATH:$HOME/go/bin"
 export PATH="$PATH:$HOME/.cargo/env"
 export PATH="$PATH:/opt/homebrew/Cellar/postgresql@13/13.12/bin"
+export PATH="$PATH:/Applications/SuperCollider.app/Contents/MacOS"
 export GOOGLE_APPLICATION_CREDENTIALS="$HOME/.gcp/creds"
+export EZA_CONFIG_DIR="$HOME/.config/eza"
 
 nvm use lts &> /dev/null
 
@@ -69,3 +77,5 @@ end
 # The next line updates PATH for the Google Cloud SDK.
 if [ -f '/Users/srcpnk/.gcp-sdk/google-cloud-sdk/path.fish.inc' ]; . '/Users/srcpnk/.gcp-sdk/google-cloud-sdk/path.fish.inc'; end
 zoxide init --cmd cd fish | source
+
+set -q GHCUP_INSTALL_BASE_PREFIX[1]; or set GHCUP_INSTALL_BASE_PREFIX $HOME ; set -gx PATH $HOME/.cabal/bin $PATH /Users/srcpnk/.ghcup/bin # ghcup-env
