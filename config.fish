@@ -54,6 +54,7 @@ export PATH="$PATH:$HOME/go/bin"
 export PATH="$PATH:$HOME/.cargo/env"
 export PATH="$PATH:/opt/homebrew/Cellar/postgresql@13/13.12/bin"
 export PATH="$PATH:/Applications/SuperCollider.app/Contents/MacOS"
+export PATH="$PATH:/Applications/Aseprite.app/Contents/MacOS"
 export GOOGLE_APPLICATION_CREDENTIALS="$HOME/.gcp/creds"
 export EZA_CONFIG_DIR="$HOME/.config/eza"
 
