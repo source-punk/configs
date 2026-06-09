@@ -10,6 +10,8 @@ theme = vague.conf
 # theme = catppuccin-mocha.conf
 
 
+copy-on-select = false
+cursor-style-blink = false
 font-family = "Iosevka Nerd Font"
 font-style = Light
 font-style-bold = Light
