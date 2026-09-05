@@ -1,0 +1,24 @@
+sw_volume: 100
+audio_device_state:1:CoreAudio
+audio_device_state:1:my_fifo
+state: pause
+current: 7
+time: 43.213
+random: 0
+repeat: 1
+single: 0
+consume: 0
+crossfade: 0
+mixrampdb: 0
+mixrampdelay: -1
+lastloadedplaylist: 
+playlist_begin
+0:Youtube/youtube/K0HSD_i2DvA.opus
+1:Youtube/youtube/D8K90hX4PrE.opus
+2:Youtube/youtube/G3lSONLLx70.opus
+3:Youtube/youtube/ed_UWFr13pU.opus
+4:Youtube/youtube/bndL7wwAj0U.opus
+5:Youtube/Celeste Original Soundtrack/03 - [Official] Celeste Original Soundtrack - 03 - Resurrections.mp3
+6:Youtube/Celeste Original Soundtrack/15 - [Official] Celeste Original Soundtrack - 15 - Reflection.mp3
+7:Youtube/Celeste Original Soundtrack/08 - [Official] Celeste Original Soundtrack - 08 - Scattered and Lost.mp3
+playlist_end

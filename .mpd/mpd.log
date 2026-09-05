@@ -1,0 +1,578 @@
+2025-07-13T13:51:32 config: inotify: auto_update was disabled. enable during compilation phase
+2025-07-13T13:51:32 config: option "auto_resample" on line 32 was not recognized
+2025-07-13T13:51:32 config: option "use_mmap" on line 33 was not recognized
+2025-07-13T13:51:32 update: added Music/Media.localized/Music/Unknown Artist/Unknown Album/ReelAudio-37422.mp3
+2025-07-14T15:00:25 player: played "Music/Media.localized/Music/Unknown Artist/Unknown Album/ReelAudio-37422.mp3"
+2025-07-14T15:16:30 exception: No such song
+2025-07-14T15:21:15 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:21:25 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:21:25 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:21:25 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:22:24 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:22:24 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:22:29 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:22:29 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:22:31 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:22:31 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:22:36 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:22:36 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:22:56 player: played "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a"
+2025-07-14T15:23:01 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:23:01 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:23:01 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:23:16 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:23:16 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:45:54 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:45:54 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:48:20 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:48:20 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:48:23 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:48:23 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:48:42 player: played "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a"
+2025-07-14T15:48:44 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:48:46 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:48:46 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:48:58 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:48:58 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:49:01 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:49:01 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:49:25 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:49:25 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:51:24 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:51:24 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:51:37 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:51:37 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:52:22 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:52:24 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:52:24 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:52:26 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:52:26 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:52:26 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:53:14 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:53:14 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:53:14 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:53:35 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:53:35 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:53:40 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:53:40 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:53:46 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:53:46 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:53:46 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:54:26 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:54:26 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:55:19 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:55:19 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:56:34 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-14T15:56:34 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-07-19T00:59:40 exception: Failed to access /tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a: No such file or directory
+2025-07-19T00:59:40 exception: Failed to access /tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a: No such file or directory
+2025-07-19T00:59:42 exception: Failed to decode "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a"; Failed to open "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a": No such file or directory
+2025-07-19T00:59:42 player: played "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a"
+2025-07-19T00:59:42 exception: Failed to decode "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a"; Failed to open "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a": No such file or directory
+2025-07-19T00:59:45 exception: Failed to decode "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a"; Failed to open "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a": No such file or directory
+2025-07-19T00:59:45 player: played "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a"
+2025-07-19T00:59:45 exception: Failed to decode "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a"; Failed to open "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a": No such file or directory
+2025-07-19T00:59:45 player: played "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a"
+2025-07-19T00:59:50 exception: Failed to decode "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a"; Failed to open "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a": No such file or directory
+2025-07-19T00:59:50 player: played "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a"
+2025-07-19T00:59:50 exception: Failed to decode "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a"; Failed to open "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a": No such file or directory
+2025-07-19T00:59:50 player: played "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a"
+2025-07-19T00:59:51 exception: Failed to decode "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a"; Failed to open "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a": No such file or directory
+2025-07-19T00:59:51 player: played "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a"
+2025-07-19T00:59:51 exception: Failed to decode "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a"; Failed to open "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a": No such file or directory
+2025-07-19T00:59:51 player: played "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a"
+2025-07-19T00:59:51 exception: Failed to decode "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a"; Failed to open "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a": No such file or directory
+2025-07-19T00:59:51 player: played "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a"
+2025-07-19T00:59:51 exception: Failed to decode "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a"; Failed to open "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a": No such file or directory
+2025-07-19T00:59:51 player: played "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a"
+2025-07-19T00:59:51 exception: Failed to decode "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a"; Failed to open "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a": No such file or directory
+2025-07-19T00:59:51 player: played "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a"
+2025-07-19T00:59:51 exception: Failed to decode "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a"; Failed to open "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a": No such file or directory
+2025-07-19T00:59:51 exception: Failed to decode "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a"; Failed to open "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a": No such file or directory
+2025-07-19T00:59:51 player: played "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a"
+2025-07-19T00:59:52 exception: Failed to decode "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a"; Failed to open "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a": No such file or directory
+2025-07-19T00:59:52 player: played "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a"
+2025-07-19T00:59:52 exception: Failed to decode "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a"; Failed to open "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a": No such file or directory
+2025-07-19T00:59:52 player: played "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a"
+2025-07-19T01:00:05 exception: Failed to decode "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a"; Failed to open "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a": No such file or directory
+2025-07-19T01:00:05 player: played "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a"
+2025-07-19T01:00:05 exception: Failed to decode "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a"; Failed to open "/tmp/rmpc/cache/youtube/2kgJy0kZGvE.m4a": No such file or directory
+2025-07-19T01:00:05 exception: Failed to decode "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a"; Failed to open "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a": No such file or directory
+2025-07-19T01:00:05 player: played "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a"
+2025-07-19T01:00:09 exception: Failed to decode "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a"; Failed to open "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a": No such file or directory
+2025-07-19T01:00:09 player: played "/tmp/rmpc/cache/youtube/AN1RJF55NXI.m4a"
+2025-07-19T02:32:54 config: inotify: auto_update was disabled. enable during compilation phase
+2025-07-19T02:32:54 config: option "auto_resample" on line 32 was not recognized
+2025-07-19T02:32:54 config: option "use_mmap" on line 33 was not recognized
+2025-07-19T04:22:23 config: inotify: auto_update was disabled. enable during compilation phase
+2025-07-19T04:22:23 config: option "auto_resample" on line 32 was not recognized
+2025-07-19T04:22:23 config: option "use_mmap" on line 33 was not recognized
+2025-08-17T23:03:39 config: inotify: auto_update was disabled. enable during compilation phase
+2025-08-17T23:03:39 config: option "auto_resample" on line 32 was not recognized
+2025-08-17T23:03:39 config: option "use_mmap" on line 33 was not recognized
+2025-09-19T16:40:39 config: inotify: auto_update was disabled. enable during compilation phase
+2025-09-19T16:40:39 config: option "auto_resample" on line 32 was not recognized
+2025-09-19T16:40:39 config: option "use_mmap" on line 33 was not recognized
+2025-10-04T14:34:00 config: inotify: auto_update was disabled. enable during compilation phase
+2025-10-04T14:34:00 config: option "auto_resample" on line 32 was not recognized
+2025-10-04T14:34:00 config: option "use_mmap" on line 33 was not recognized
+2025-11-07T10:08:41 config: inotify: auto_update was disabled. enable during compilation phase
+2025-11-07T10:08:41 config: option "auto_resample" on line 32 was not recognized
+2025-11-07T10:08:41 config: option "use_mmap" on line 33 was not recognized
+2025-12-11T18:30:58 config: inotify: auto_update was disabled. enable during compilation phase
+2025-12-11T18:30:58 config: option "auto_resample" on line 32 was not recognized
+2025-12-11T18:30:58 config: option "use_mmap" on line 33 was not recognized
+2025-12-11T19:01:56 config: inotify: auto_update was disabled. enable during compilation phase
+2025-12-11T19:01:56 config: option "auto_resample" on line 32 was not recognized
+2025-12-11T19:01:56 config: option "use_mmap" on line 33 was not recognized
+2025-12-11T19:23:40 config: inotify: auto_update was disabled. enable during compilation phase
+2025-12-11T19:23:40 config: option "auto_resample" on line 32 was not recognized
+2025-12-11T19:23:40 config: option "use_mmap" on line 33 was not recognized
+2025-12-11T19:28:45 config: inotify: auto_update was disabled. enable during compilation phase
+2025-12-11T19:28:45 config: option "auto_resample" on line 32 was not recognized
+2025-12-11T19:28:45 config: option "use_mmap" on line 33 was not recognized
+2025-12-11T19:32:11 config: inotify: auto_update was disabled. enable during compilation phase
+2025-12-11T19:32:11 config: option "auto_resample" on line 32 was not recognized
+2025-12-11T19:32:11 config: option "use_mmap" on line 33 was not recognized
+2025-12-11T19:39:42 config: inotify: auto_update was disabled. enable during compilation phase
+2025-12-11T19:39:42 config: option "auto_resample" on line 32 was not recognized
+2025-12-11T19:39:42 config: option "use_mmap" on line 33 was not recognized
+2025-12-11T19:41:21 config: inotify: auto_update was disabled. enable during compilation phase
+2025-12-11T19:41:21 config: option "auto_resample" on line 32 was not recognized
+2025-12-11T19:41:21 config: option "use_mmap" on line 33 was not recognized
+2025-12-11T21:11:46 config: inotify: auto_update was disabled. enable during compilation phase
+2025-12-11T21:11:46 config: option "auto_resample" on line 32 was not recognized
+2025-12-11T21:11:46 config: option "use_mmap" on line 33 was not recognized
+2026-01-06T02:54:00 config: inotify: auto_update was disabled. enable during compilation phase
+2026-01-06T02:54:00 config: option "auto_resample" on line 32 was not recognized
+2026-01-06T02:54:00 config: option "use_mmap" on line 33 was not recognized
+2026-01-10T09:18:02 config: inotify: auto_update was disabled. enable during compilation phase
+2026-01-10T09:18:02 config: option "auto_resample" on line 32 was not recognized
+2026-01-10T09:18:02 config: option "use_mmap" on line 33 was not recognized
+2026-02-05T02:21:07 config: inotify: auto_update was disabled. enable during compilation phase
+2026-02-05T02:21:07 config: option "auto_resample" on line 32 was not recognized
+2026-02-05T02:21:07 config: option "use_mmap" on line 33 was not recognized
+2026-02-19T14:58:10 config: inotify: auto_update was disabled. enable during compilation phase
+2026-02-19T14:58:10 config: option "auto_resample" on line 32 was not recognized
+2026-02-19T14:58:10 config: option "use_mmap" on line 33 was not recognized
+2026-02-23T03:26:31 config: inotify: auto_update was disabled. enable during compilation phase
+2026-02-23T03:26:31 config: option "auto_resample" on line 32 was not recognized
+2026-02-23T03:26:31 config: option "use_mmap" on line 33 was not recognized
+2026-02-27T06:46:56 config: inotify: auto_update was disabled. enable during compilation phase
+2026-02-27T06:46:56 config: option "auto_resample" on line 32 was not recognized
+2026-02-27T06:46:56 config: option "use_mmap" on line 33 was not recognized
+2026-03-13T02:15:43 config: inotify: auto_update was disabled. enable during compilation phase
+2026-03-13T02:15:43 config: option "auto_resample" on line 32 was not recognized
+2026-03-13T02:15:43 config: option "use_mmap" on line 33 was not recognized
+2026-03-28T04:12:46 config: inotify: auto_update was disabled. enable during compilation phase
+2026-03-28T04:12:46 config: option "auto_resample" on line 32 was not recognized
+2026-03-28T04:12:46 config: option "use_mmap" on line 33 was not recognized
+2026-04-07T20:05:09 config: inotify: auto_update was disabled. enable during compilation phase
+2026-04-07T20:05:09 config: option "auto_resample" on line 32 was not recognized
+2026-04-07T20:05:09 config: option "use_mmap" on line 33 was not recognized
+2026-04-09T17:41:34 config: inotify: auto_update was disabled. enable during compilation phase
+2026-04-09T17:41:34 config: option "auto_resample" on line 32 was not recognized
+2026-04-09T17:41:34 config: option "use_mmap" on line 33 was not recognized
+2026-05-22T05:14:39 config: inotify: auto_update was disabled. enable during compilation phase
+2026-05-22T05:14:39 config: option "auto_resample" on line 32 was not recognized
+2026-05-22T05:14:39 config: option "use_mmap" on line 33 was not recognized
+2026-06-20T03:11:59 config: inotify: auto_update was disabled. enable during compilation phase
+2026-06-20T03:11:59 config: option "auto_resample" on line 32 was not recognized
+2026-06-20T03:11:59 config: option "use_mmap" on line 33 was not recognized
+2026-06-22T03:54:24 config: inotify: auto_update was disabled. enable during compilation phase
+2026-06-22T03:54:24 config: option "auto_resample" on line 32 was not recognized
+2026-06-22T03:54:24 config: option "use_mmap" on line 33 was not recognized
+2026-07-06T11:20:01 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-06T11:20:01 config: option "auto_resample" on line 32 was not recognized
+2026-07-06T11:20:01 config: option "use_mmap" on line 33 was not recognized
+2026-07-06T11:35:56 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-06T11:35:56 config: option "auto_resample" on line 32 was not recognized
+2026-07-06T11:35:56 config: option "use_mmap" on line 33 was not recognized
+2026-07-06T12:29:34 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-06T12:29:34 config: option "auto_resample" on line 32 was not recognized
+2026-07-06T12:29:34 config: option "use_mmap" on line 33 was not recognized
+2026-07-07T01:36:21 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-07T01:36:21 config: option "auto_resample" on line 32 was not recognized
+2026-07-07T01:36:21 config: option "use_mmap" on line 33 was not recognized
+2026-07-07T12:01:26 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-07T12:01:26 config: option "auto_resample" on line 32 was not recognized
+2026-07-07T12:01:26 config: option "use_mmap" on line 33 was not recognized
+2026-07-07T22:49:01 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-07T22:49:01 config: option "auto_resample" on line 32 was not recognized
+2026-07-07T22:49:01 config: option "use_mmap" on line 33 was not recognized
+2026-07-08T14:09:02 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-08T14:09:02 config: option "auto_resample" on line 32 was not recognized
+2026-07-08T14:09:02 config: option "use_mmap" on line 33 was not recognized
+2026-07-08T16:53:38 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-08T16:53:38 config: option "auto_resample" on line 32 was not recognized
+2026-07-08T16:53:38 config: option "use_mmap" on line 33 was not recognized
+2026-07-08T17:02:06 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-08T17:02:06 config: option "auto_resample" on line 32 was not recognized
+2026-07-08T17:02:06 config: option "use_mmap" on line 33 was not recognized
+2026-07-10T13:14:29 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-10T13:14:29 config: option "auto_resample" on line 32 was not recognized
+2026-07-10T13:14:29 config: option "use_mmap" on line 33 was not recognized
+2026-07-10T22:54:00 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-10T22:54:00 config: option "auto_resample" on line 32 was not recognized
+2026-07-10T22:54:00 config: option "use_mmap" on line 33 was not recognized
+2026-07-10T23:30:18 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-10T23:30:18 config: option "auto_resample" on line 32 was not recognized
+2026-07-10T23:30:18 config: option "use_mmap" on line 33 was not recognized
+2026-07-11T02:06:10 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-11T02:06:10 config: option "auto_resample" on line 32 was not recognized
+2026-07-11T02:06:10 config: option "use_mmap" on line 33 was not recognized
+2026-07-11T14:14:56 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-11T14:14:56 config: option "auto_resample" on line 32 was not recognized
+2026-07-11T14:14:56 config: option "use_mmap" on line 33 was not recognized
+2026-07-12T01:09:31 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-12T01:09:31 config: option "auto_resample" on line 32 was not recognized
+2026-07-12T01:09:31 config: option "use_mmap" on line 33 was not recognized
+2026-07-12T02:09:45 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-12T02:09:45 config: option "auto_resample" on line 32 was not recognized
+2026-07-12T02:09:45 config: option "use_mmap" on line 33 was not recognized
+2026-07-13T15:40:10 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-13T15:40:10 config: option "auto_resample" on line 32 was not recognized
+2026-07-13T15:40:10 config: option "use_mmap" on line 33 was not recognized
+2026-07-13T16:56:49 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-13T16:56:49 config: option "auto_resample" on line 32 was not recognized
+2026-07-13T16:56:49 config: option "use_mmap" on line 33 was not recognized
+2026-07-13T19:34:40 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-13T19:34:40 config: option "auto_resample" on line 32 was not recognized
+2026-07-13T19:34:40 config: option "use_mmap" on line 33 was not recognized
+2026-07-13T19:50:04 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-13T19:50:04 config: option "auto_resample" on line 32 was not recognized
+2026-07-13T19:50:04 config: option "use_mmap" on line 33 was not recognized
+2026-07-16T13:26:57 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-16T13:26:57 config: option "auto_resample" on line 32 was not recognized
+2026-07-16T13:26:57 config: option "use_mmap" on line 33 was not recognized
+2026-07-19T14:17:45 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-19T14:17:45 config: option "auto_resample" on line 32 was not recognized
+2026-07-19T14:17:45 config: option "use_mmap" on line 33 was not recognized
+2026-07-19T16:39:13 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-19T16:39:13 config: option "auto_resample" on line 32 was not recognized
+2026-07-19T16:39:13 config: option "use_mmap" on line 33 was not recognized
+2026-07-21T00:06:22 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-21T00:06:22 config: option "auto_resample" on line 32 was not recognized
+2026-07-21T00:06:22 config: option "use_mmap" on line 33 was not recognized
+2026-07-21T18:02:20 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-21T18:02:20 config: option "auto_resample" on line 32 was not recognized
+2026-07-21T18:02:20 config: option "use_mmap" on line 33 was not recognized
+2026-07-22T11:56:48 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-22T11:56:48 config: option "auto_resample" on line 32 was not recognized
+2026-07-22T11:56:48 config: option "use_mmap" on line 33 was not recognized
+2026-07-22T16:32:19 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-22T16:32:19 config: option "auto_resample" on line 32 was not recognized
+2026-07-22T16:32:19 config: option "use_mmap" on line 33 was not recognized
+2026-07-27T14:16:18 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-27T14:16:18 config: option "auto_resample" on line 32 was not recognized
+2026-07-27T14:16:18 config: option "use_mmap" on line 33 was not recognized
+2026-07-27T17:46:13 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-27T17:46:13 config: option "auto_resample" on line 32 was not recognized
+2026-07-27T17:46:13 config: option "use_mmap" on line 33 was not recognized
+2026-07-27T18:41:55 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-27T18:41:55 config: option "auto_resample" on line 32 was not recognized
+2026-07-27T18:41:55 config: option "use_mmap" on line 33 was not recognized
+2026-07-27T21:47:33 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-27T21:47:33 config: option "auto_resample" on line 32 was not recognized
+2026-07-27T21:47:33 config: option "use_mmap" on line 33 was not recognized
+2026-07-28T14:56:17 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-28T14:56:17 config: option "auto_resample" on line 32 was not recognized
+2026-07-28T14:56:17 config: option "use_mmap" on line 33 was not recognized
+2026-07-28T20:32:26 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-28T20:32:26 config: option "auto_resample" on line 32 was not recognized
+2026-07-28T20:32:26 config: option "use_mmap" on line 33 was not recognized
+2026-07-29T23:10:13 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-29T23:10:13 config: option "auto_resample" on line 32 was not recognized
+2026-07-29T23:10:13 config: option "use_mmap" on line 33 was not recognized
+2026-07-30T15:34:22 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-30T15:34:22 config: option "auto_resample" on line 32 was not recognized
+2026-07-30T15:34:22 config: option "use_mmap" on line 33 was not recognized
+2026-07-30T22:10:38 config: inotify: auto_update was disabled. enable during compilation phase
+2026-07-30T22:10:38 config: option "auto_resample" on line 32 was not recognized
+2026-07-30T22:10:38 config: option "use_mmap" on line 33 was not recognized
+2026-08-02T00:45:52 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-02T00:45:52 config: option "auto_resample" on line 32 was not recognized
+2026-08-02T00:45:52 config: option "use_mmap" on line 33 was not recognized
+2026-08-03T03:17:19 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-03T03:17:19 config: option "auto_resample" on line 32 was not recognized
+2026-08-03T03:17:19 config: option "use_mmap" on line 33 was not recognized
+2026-08-03T17:59:19 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-03T17:59:19 config: option "auto_resample" on line 32 was not recognized
+2026-08-03T17:59:19 config: option "use_mmap" on line 33 was not recognized
+2026-08-04T15:32:56 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-04T15:32:56 config: option "auto_resample" on line 32 was not recognized
+2026-08-04T15:32:56 config: option "use_mmap" on line 33 was not recognized
+2026-08-05T12:44:22 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-05T12:44:22 config: option "auto_resample" on line 32 was not recognized
+2026-08-05T12:44:22 config: option "use_mmap" on line 33 was not recognized
+2026-08-05T16:06:44 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-05T16:06:44 config: option "auto_resample" on line 32 was not recognized
+2026-08-05T16:06:44 config: option "use_mmap" on line 33 was not recognized
+2026-08-05T16:25:08 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-05T16:25:08 config: option "auto_resample" on line 32 was not recognized
+2026-08-05T16:25:08 config: option "use_mmap" on line 33 was not recognized
+2026-08-08T14:02:50 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-08T14:02:50 config: option "auto_resample" on line 32 was not recognized
+2026-08-08T14:02:50 config: option "use_mmap" on line 33 was not recognized
+2026-08-08T14:14:38 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-08T14:14:38 config: option "auto_resample" on line 32 was not recognized
+2026-08-08T14:14:38 config: option "use_mmap" on line 33 was not recognized
+2026-08-08T16:51:03 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-08T16:51:03 config: option "auto_resample" on line 32 was not recognized
+2026-08-08T16:51:03 config: option "use_mmap" on line 33 was not recognized
+2026-08-08T19:02:18 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-08T19:02:18 config: option "auto_resample" on line 32 was not recognized
+2026-08-08T19:02:18 config: option "use_mmap" on line 33 was not recognized
+2026-08-08T20:41:34 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-08T20:41:34 config: option "auto_resample" on line 32 was not recognized
+2026-08-08T20:41:34 config: option "use_mmap" on line 33 was not recognized
+2026-08-09T01:39:28 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-09T01:39:28 config: option "auto_resample" on line 32 was not recognized
+2026-08-09T01:39:28 config: option "use_mmap" on line 33 was not recognized
+2026-08-09T22:46:44 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-09T22:46:44 config: option "auto_resample" on line 32 was not recognized
+2026-08-09T22:46:44 config: option "use_mmap" on line 33 was not recognized
+2026-08-10T17:08:03 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-10T17:08:03 config: option "auto_resample" on line 32 was not recognized
+2026-08-10T17:08:03 config: option "use_mmap" on line 33 was not recognized
+2026-08-10T21:39:28 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-10T21:39:28 config: option "auto_resample" on line 32 was not recognized
+2026-08-10T21:39:28 config: option "use_mmap" on line 33 was not recognized
+2026-08-11T13:08:52 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-11T13:08:52 config: option "auto_resample" on line 32 was not recognized
+2026-08-11T13:08:52 config: option "use_mmap" on line 33 was not recognized
+2026-08-11T15:44:18 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-11T15:44:18 config: option "auto_resample" on line 32 was not recognized
+2026-08-11T15:44:18 config: option "use_mmap" on line 33 was not recognized
+2026-08-11T18:29:38 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-11T18:29:38 config: option "auto_resample" on line 32 was not recognized
+2026-08-11T18:29:38 config: option "use_mmap" on line 33 was not recognized
+2026-08-11T21:39:30 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-11T21:39:30 config: option "auto_resample" on line 32 was not recognized
+2026-08-11T21:39:30 config: option "use_mmap" on line 33 was not recognized
+2026-08-12T13:23:59 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-12T13:23:59 config: option "auto_resample" on line 32 was not recognized
+2026-08-12T13:23:59 config: option "use_mmap" on line 33 was not recognized
+2026-08-14T11:22:57 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-14T11:22:57 config: option "auto_resample" on line 32 was not recognized
+2026-08-14T11:22:57 config: option "use_mmap" on line 33 was not recognized
+2026-08-15T03:41:35 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-15T03:41:35 config: option "auto_resample" on line 32 was not recognized
+2026-08-15T03:41:35 config: option "use_mmap" on line 33 was not recognized
+2026-08-15T13:30:18 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-15T13:30:18 config: option "auto_resample" on line 32 was not recognized
+2026-08-15T13:30:18 config: option "use_mmap" on line 33 was not recognized
+2026-08-15T15:20:07 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-15T15:20:07 config: option "auto_resample" on line 32 was not recognized
+2026-08-15T15:20:07 config: option "use_mmap" on line 33 was not recognized
+2026-08-15T18:25:05 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-15T18:25:05 config: option "auto_resample" on line 32 was not recognized
+2026-08-15T18:25:05 config: option "use_mmap" on line 33 was not recognized
+2026-08-16T17:12:39 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-16T17:12:39 config: option "auto_resample" on line 32 was not recognized
+2026-08-16T17:12:39 config: option "use_mmap" on line 33 was not recognized
+2026-08-17T01:58:17 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-17T01:58:17 config: option "auto_resample" on line 32 was not recognized
+2026-08-17T01:58:17 config: option "use_mmap" on line 33 was not recognized
+2026-08-17T14:17:09 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-17T14:17:09 config: option "auto_resample" on line 32 was not recognized
+2026-08-17T14:17:09 config: option "use_mmap" on line 33 was not recognized
+2026-08-17T16:31:18 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-17T16:31:18 config: option "auto_resample" on line 32 was not recognized
+2026-08-17T16:31:18 config: option "use_mmap" on line 33 was not recognized
+2026-08-17T17:28:28 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-17T17:28:28 config: option "auto_resample" on line 32 was not recognized
+2026-08-17T17:28:28 config: option "use_mmap" on line 33 was not recognized
+2026-08-18T02:13:00 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-18T02:13:00 config: option "auto_resample" on line 32 was not recognized
+2026-08-18T02:13:00 config: option "use_mmap" on line 33 was not recognized
+2026-08-18T22:30:57 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-18T22:30:57 config: option "auto_resample" on line 32 was not recognized
+2026-08-18T22:30:57 config: option "use_mmap" on line 33 was not recognized
+2026-08-19T08:36:27 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-19T08:36:27 config: option "auto_resample" on line 32 was not recognized
+2026-08-19T08:36:27 config: option "use_mmap" on line 33 was not recognized
+2026-08-19T13:26:37 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-19T13:26:37 config: option "auto_resample" on line 32 was not recognized
+2026-08-19T13:26:37 config: option "use_mmap" on line 33 was not recognized
+2026-08-19T23:21:24 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-19T23:21:24 config: option "auto_resample" on line 32 was not recognized
+2026-08-19T23:21:24 config: option "use_mmap" on line 33 was not recognized
+2026-08-20T14:09:22 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-20T14:09:22 config: option "auto_resample" on line 32 was not recognized
+2026-08-20T14:09:22 config: option "use_mmap" on line 33 was not recognized
+2026-08-20T19:07:45 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-20T19:07:45 config: option "auto_resample" on line 32 was not recognized
+2026-08-20T19:07:45 config: option "use_mmap" on line 33 was not recognized
+2026-08-20T21:23:15 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-20T21:23:15 config: option "auto_resample" on line 32 was not recognized
+2026-08-20T21:23:15 config: option "use_mmap" on line 33 was not recognized
+2026-08-21T09:52:34 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-21T09:52:34 config: option "auto_resample" on line 32 was not recognized
+2026-08-21T09:52:34 config: option "use_mmap" on line 33 was not recognized
+2026-08-21T15:04:41 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-21T15:04:41 config: option "auto_resample" on line 32 was not recognized
+2026-08-21T15:04:41 config: option "use_mmap" on line 33 was not recognized
+2026-08-21T17:44:12 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-21T17:44:12 config: option "auto_resample" on line 32 was not recognized
+2026-08-21T17:44:12 config: option "use_mmap" on line 33 was not recognized
+2026-08-21T23:41:33 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-21T23:41:33 config: option "auto_resample" on line 32 was not recognized
+2026-08-21T23:41:33 config: option "use_mmap" on line 33 was not recognized
+2026-08-22T11:56:07 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-22T11:56:07 config: option "auto_resample" on line 32 was not recognized
+2026-08-22T11:56:07 config: option "use_mmap" on line 33 was not recognized
+2026-08-22T14:36:25 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-22T14:36:25 config: option "auto_resample" on line 32 was not recognized
+2026-08-22T14:36:25 config: option "use_mmap" on line 33 was not recognized
+2026-08-23T01:50:07 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-23T01:50:07 config: option "auto_resample" on line 32 was not recognized
+2026-08-23T01:50:07 config: option "use_mmap" on line 33 was not recognized
+2026-08-23T02:05:37 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-23T02:05:37 config: option "auto_resample" on line 32 was not recognized
+2026-08-23T02:05:37 config: option "use_mmap" on line 33 was not recognized
+2026-08-23T08:10:58 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-23T08:10:58 config: option "auto_resample" on line 32 was not recognized
+2026-08-23T08:10:58 config: option "use_mmap" on line 33 was not recognized
+2026-08-23T12:09:17 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-23T12:09:17 config: option "auto_resample" on line 32 was not recognized
+2026-08-23T12:09:17 config: option "use_mmap" on line 33 was not recognized
+2026-08-23T18:32:18 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-23T18:32:18 config: option "auto_resample" on line 32 was not recognized
+2026-08-23T18:32:18 config: option "use_mmap" on line 33 was not recognized
+2026-08-23T19:04:48 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-23T19:04:48 config: option "auto_resample" on line 32 was not recognized
+2026-08-23T19:04:48 config: option "use_mmap" on line 33 was not recognized
+2026-08-23T23:31:17 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-23T23:31:17 config: option "auto_resample" on line 32 was not recognized
+2026-08-23T23:31:17 config: option "use_mmap" on line 33 was not recognized
+2026-08-24T10:40:04 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-24T10:40:04 config: option "auto_resample" on line 32 was not recognized
+2026-08-24T10:40:04 config: option "use_mmap" on line 33 was not recognized
+2026-08-24T23:16:59 config: inotify: auto_update was disabled. enable during compilation phase
+2026-08-24T23:16:59 config: option "auto_resample" on line 32 was not recognized
+2026-08-24T23:16:59 config: option "use_mmap" on line 33 was not recognized
+2026-09-05T14:59:52 config: inotify: auto_update was disabled. enable during compilation phase
+2026-09-05T14:59:52 config: option "auto_resample" on line 32 was not recognized
+2026-09-05T14:59:52 config: option "use_mmap" on line 33 was not recognized
+2026-09-05T15:17:24 exception: Failed to decode "/Users/srcpnk/Music/Music/Media.localized/Music/Unknown Artist/Unknown Album/ReelAudio-37422.mp3"; Failed to open "/Users/srcpnk/Music/Music/Media.localized/Music/Unknown Artist/Unknown Album/ReelAudio-37422.mp3": No such file or directory
+2026-09-05T15:17:24 player: played "Music/Media.localized/Music/Unknown Artist/Unknown Album/ReelAudio-37422.mp3"
+2026-09-05T15:17:27 exception: Failed to decode "/Users/srcpnk/Music/Music/Media.localized/Music/Unknown Artist/Unknown Album/ReelAudio-37422.mp3"; Failed to open "/Users/srcpnk/Music/Music/Media.localized/Music/Unknown Artist/Unknown Album/ReelAudio-37422.mp3": No such file or directory
+2026-09-05T15:17:27 player: played "Music/Media.localized/Music/Unknown Artist/Unknown Album/ReelAudio-37422.mp3"
+2026-09-05T15:17:27 exception: Failed to decode "/Users/srcpnk/Music/Music/Media.localized/Music/Unknown Artist/Unknown Album/ReelAudio-37422.mp3"; Failed to open "/Users/srcpnk/Music/Music/Media.localized/Music/Unknown Artist/Unknown Album/ReelAudio-37422.mp3": No such file or directory
+2026-09-05T15:20:03 player: played "/Users/srcpnk/.config/rmpc/cache/youtube/5hxvavbiLqg.opus"
+2026-09-05T15:25:32 player: played "/Users/srcpnk/.config/rmpc/cache/youtube/jemj-_oLlvA.opus"
+2026-09-05T15:26:08 player: played "/Users/srcpnk/.config/rmpc/cache/youtube/rYEDA3JcQqw.opus"
+2026-09-05T15:26:41 player: played "/Users/srcpnk/.config/rmpc/cache/youtube/rYEDA3JcQqw.opus"
+2026-09-05T15:35:51 update: added Music/Media.localized/Music/Unknown Artist/Unknown Album/random6.wav
+2026-09-05T15:35:51 update: added Music/Media.localized/Music/Unknown Artist/Unknown Album/random5.wav
+2026-09-05T15:35:51 update: added Music/Media.localized/Music/Unknown Artist/Unknown Album/bubble.wav
+2026-09-05T15:35:51 update: added Music/Media.localized/Music/Unknown Artist/Unknown Album/cloth-heavy.wav
+2026-09-05T15:35:51 update: added Music/Media.localized/Music/Unknown Artist/Unknown Album/random1.wav
+2026-09-05T15:35:51 update: added Music/Media.localized/Music/Unknown Artist/Unknown Album/random2.wav
+2026-09-05T15:35:51 update: added Music/Media.localized/Music/Unknown Artist/Unknown Album/beads.wav
+2026-09-05T15:35:51 update: added Music/Media.localized/Music/Unknown Artist/Unknown Album/burp.wav
+2026-09-05T15:35:51 update: added Music/Media.localized/Music/Unknown Artist/Unknown Album/bubble3.wav
+2026-09-05T15:35:51 update: added Music/Media.localized/Music/Unknown Artist/Unknown Album/chainmail1.wav
+2026-09-05T15:35:51 update: added Music/Media.localized/Music/Unknown Artist/Unknown Album/coin3.wav
+2026-09-05T15:35:51 update: added Music/Media.localized/Music/Unknown Artist/Unknown Album/chainmail2.wav
+2026-09-05T15:35:51 update: added Music/Media.localized/Music/Unknown Artist/Unknown Album/coin.wav
+2026-09-05T15:35:51 update: added Music/Media.localized/Music/Unknown Artist/Unknown Album/metal-ringing.wav
+2026-09-05T15:35:51 update: added Music/Media.localized/Music/Unknown Artist/Unknown Album/armor-light.wav
+2026-09-05T15:35:51 update: added Music/Media.localized/Music/Unknown Artist/Unknown Album/door.wav
+2026-09-05T15:35:51 update: removing Music/Media.localized/Music/Unknown Artist/Unknown Album/ReelAudio-37422.mp3
+2026-09-05T15:48:16 player: played "/Users/srcpnk/.config/rmpc/cache/youtube/EO2lkMIxvUU.opus"
+2026-09-05T15:53:50 player: played "/Users/srcpnk/.config/rmpc/cache/youtube/fnWypQz6X2U.opus"
+2026-09-05T15:58:36 player: played "/Users/srcpnk/.config/rmpc/cache/youtube/UBGfS7S9BYg.opus"
+2026-09-05T15:58:56 player: played "/Users/srcpnk/.config/rmpc/cache/youtube/UBGfS7S9BYg.opus"
+2026-09-05T16:00:06 player: played "/Users/srcpnk/.config/rmpc/cache/youtube/1rwAvUvvQzQ.opus"
+2026-09-05T16:09:54 player: played "/Users/srcpnk/.config/rmpc/cache/youtube/fnWypQz6X2U.opus"
+2026-09-05T16:20:16 update: added Youtube/Celeste Original Soundtrack/15 - [Official] Celeste Original Soundtrack - 15 - Reflection.mp3
+2026-09-05T16:20:16 update: added Youtube/Celeste Original Soundtrack/01 - [Official] Celeste Original Soundtrack - 01 - Prologue.mp3
+2026-09-05T16:20:16 update: added Youtube/Celeste Original Soundtrack/03 - [Official] Celeste Original Soundtrack - 03 - Resurrections.mp3
+2026-09-05T16:20:16 update: added Youtube/Celeste Original Soundtrack/09 - [Official] Celeste Original Soundtrack - 09 - Golden.mp3
+2026-09-05T16:20:16 update: added Youtube/Celeste Original Soundtrack/21 - [Official] Celeste Original Soundtrack - 21 - My Dearest Friends.mp3
+2026-09-05T16:20:16 update: added Youtube/Celeste Original Soundtrack/05 - [Official] Celeste Original Soundtrack - 05 - Postcard from Celeste Mountain.mp3
+2026-09-05T16:20:16 update: added Youtube/Celeste Original Soundtrack/04 - [Official] Celeste Original Soundtrack - 04 - Awake.mp3
+2026-09-05T16:20:16 update: added Youtube/Celeste Original Soundtrack/18 - [Official] Celeste Original Soundtrack - 18 - Reach for the Summit.mp3
+2026-09-05T16:20:16 update: added Youtube/Celeste Original Soundtrack/13 - [Official] Celeste Original Soundtrack - 13 - Madeline and Theo.mp3
+2026-09-05T16:20:16 update: added Youtube/Celeste Original Soundtrack/19 - [Official] Celeste Original Soundtrack - 19 - Exhale.mp3
+2026-09-05T16:20:16 update: added Youtube/Celeste Original Soundtrack/08 - [Official] Celeste Original Soundtrack - 08 - Scattered and Lost.mp3
+2026-09-05T16:20:16 update: added Youtube/Celeste Original Soundtrack/14 - [Official] Celeste Original Soundtrack - 14 - Starjump.mp3
+2026-09-05T16:20:16 update: added Youtube/Celeste Original Soundtrack/11 - [Official] Celeste Original Soundtrack - 11 - Quiet and Falling.mp3
+2026-09-05T16:20:16 update: added Youtube/Celeste Original Soundtrack/02 - [Official] Celeste Original Soundtrack - 02 - First Steps.mp3
+2026-09-05T16:20:16 update: added Youtube/Celeste Original Soundtrack/16 - [Official] Celeste Original Soundtrack - 16 - Confronting Myself.mp3
+2026-09-05T16:20:16 update: added Youtube/Celeste Original Soundtrack/10 - [Official] Celeste Original Soundtrack - 10 - Anxiety.mp3
+2026-09-05T16:20:16 update: added Youtube/Celeste Original Soundtrack/07 - [Official] Celeste Original Soundtrack - 07 - Spirit of Hospitality.mp3
+2026-09-05T16:20:16 update: added Youtube/Celeste Original Soundtrack/20 - [Official] Celeste Original Soundtrack - 20 - Heart of the Mountain.mp3
+2026-09-05T16:20:16 update: added Youtube/Celeste Original Soundtrack/06 - [Official] Celeste Original Soundtrack - 06 - Checking In.mp3
+2026-09-05T16:20:16 update: added Youtube/Celeste Original Soundtrack/12 - [Official] Celeste Original Soundtrack - 12 - In the Mirror.mp3
+2026-09-05T16:20:16 update: added Youtube/Celeste Original Soundtrack/17 - [Official] Celeste Original Soundtrack - 17 - Little Goth.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/25 - Don't Forget What I Taught You.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/13 - Zenith.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/02 - Old Earth.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/07 - Region Secured.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/15 - Pinnacle Robotics.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/19 - The Wasteland.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/21 - A.C.I.D..mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/24 - Into the Breach.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/04 - Old War Machines.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/14 - Blitzkrieg.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/26 - Bonus - Trailer.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/18 - Detritus.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/12 - Brood Mother.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/23 - Apocalypse.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/03 - Antiquity Row.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/05 - Relics.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/27 - Into the Breach： Advanced Edition Archive OST [HQ].mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/29 - Into the Breach： Advanced Edition Pinnacle OST [HQ].mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/28 - Into the Breach： Advanced Edition R.S.T OST [HQ].mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/09 - Rusting Hulks.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/06 - Seismic Activity.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/01 - Open a Breach.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/16 - Rift Riders.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/17 - Frozen Death.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/08 - Red Sands.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/10 - The Blast Garden.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/20 - Reprocessing.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/30 - Into the Breach： Advanced Edition Detritus OST [HQ].mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/11 - Cataclysm.mp3
+2026-09-05T16:20:16 update: added Youtube/Into the Breach + AE OST/22 - Hive Leader.mp3
+2026-09-05T16:21:39 player: played "/Users/srcpnk/.config/rmpc/cache/youtube/OjVivQVKrCE.opus"
+2026-09-05T16:22:05 player: played "Youtube/Celeste Original Soundtrack/03 - [Official] Celeste Original Soundtrack - 03 - Resurrections.mp3"
+2026-09-05T16:24:29 exception: Failed to access /Users/srcpnk/Music/rmpc: No such file or directory
+2026-09-05T16:25:02 exception: Failed to access /Users/srcpnk/Music/~: No such file or directory
+2026-09-05T16:25:27 player: played "Youtube/Into the Breach + AE OST/04 - Old War Machines.mp3"
+2026-09-05T16:26:24 exception: No such song
+2026-09-05T16:26:24 exception: No such song
+2026-09-05T16:26:24 player: played "Youtube/Into the Breach + AE OST/28 - Into the Breach： Advanced Edition R.S.T OST [HQ].mp3"
+2026-09-05T16:27:05 exception: No such song
+2026-09-05T16:27:05 update: added Youtube/youtube/K0HSD_i2DvA.opus
+2026-09-05T16:29:16 player: played "Youtube/youtube/K0HSD_i2DvA.opus"
+2026-09-05T16:32:30 exception: No such song
+2026-09-05T16:32:30 update: added Youtube/youtube/D8K90hX4PrE.opus
+2026-09-05T16:34:12 player: played "Youtube/youtube/D8K90hX4PrE.opus"
+2026-09-05T16:36:02 exception: No such song
+2026-09-05T16:36:02 update: added Youtube/youtube/G3lSONLLx70.opus
+2026-09-05T16:41:25 player: played "Youtube/Into the Breach + AE OST/04 - Old War Machines.mp3"
+2026-09-05T16:46:55 exception: No such song
+2026-09-05T16:46:55 update: added Youtube/youtube/bndL7wwAj0U.opus
+2026-09-05T16:47:45 exception: No such song
+2026-09-05T16:47:45 update: added Youtube/youtube/ed_UWFr13pU.opus
+2026-09-05T16:52:19 update: removing Music/Media.localized/Music/Unknown Artist/Unknown Album/random6.wav
+2026-09-05T16:52:19 update: removing Music/Media.localized/Music/Unknown Artist/Unknown Album/random5.wav
+2026-09-05T16:52:19 update: removing Music/Media.localized/Music/Unknown Artist/Unknown Album/random2.wav
+2026-09-05T16:52:19 update: removing Music/Media.localized/Music/Unknown Artist/Unknown Album/random1.wav
+2026-09-05T16:52:19 update: removing Music/Media.localized/Music/Unknown Artist/Unknown Album/metal-ringing.wav
+2026-09-05T16:52:19 update: removing Music/Media.localized/Music/Unknown Artist/Unknown Album/door.wav
+2026-09-05T16:52:19 update: removing Music/Media.localized/Music/Unknown Artist/Unknown Album/coin3.wav
+2026-09-05T16:52:19 update: removing Music/Media.localized/Music/Unknown Artist/Unknown Album/coin.wav
+2026-09-05T16:52:19 update: removing Music/Media.localized/Music/Unknown Artist/Unknown Album/cloth-heavy.wav
+2026-09-05T16:52:19 update: removing Music/Media.localized/Music/Unknown Artist/Unknown Album/chainmail2.wav
+2026-09-05T16:52:19 update: removing Music/Media.localized/Music/Unknown Artist/Unknown Album/chainmail1.wav
+2026-09-05T16:52:19 update: removing Music/Media.localized/Music/Unknown Artist/Unknown Album/burp.wav
+2026-09-05T16:52:19 update: removing Music/Media.localized/Music/Unknown Artist/Unknown Album/bubble3.wav
+2026-09-05T16:52:19 update: removing Music/Media.localized/Music/Unknown Artist/Unknown Album/bubble.wav
+2026-09-05T16:52:19 update: removing Music/Media.localized/Music/Unknown Artist/Unknown Album/beads.wav
+2026-09-05T16:52:19 update: removing Music/Media.localized/Music/Unknown Artist/Unknown Album/armor-light.wav
+2026-09-05T16:52:29 player: played "Youtube/youtube/bndL7wwAj0U.opus"
