@@ -173,18 +173,6 @@
                 direction: Horizontal,
                 panes: [
                     (
-                        size: "35%",
-                        pane: Split(
-                            direction: Vertical,
-                            panes: [
-                                (
-                                    size: "100%",
-                                    pane: Pane(AlbumArt)
-                                ),
-                            ],
-                        ),
-                    ), 
-                    (
                         size: "65%",
                         pane: Split(
                             direction: Vertical,
@@ -216,12 +204,8 @@
                                                 pane: Pane(Empty())
                                             ),
                                             (
-                                                size: "50%",
+                                                size: "100%",
                                                 pane: Pane(Queue)
-                                            ),
-                                            (
-                                                size: "50%",
-                                                pane: Pane(Cava)
                                             ),
                                         ]
                                     )
@@ -229,6 +213,22 @@
                             ],
                         )
                     ),
+                    (
+                        size: "35%",
+                        pane: Split(
+                            direction: Vertical,
+                            panes: [
+                                (
+                                    size: "50%",
+                                    pane: Pane(AlbumArt)
+                                ),
+								(
+									size: "50%",
+									pane: Pane(Cava)
+								),
+                            ],
+                        ),
+                    ), 
                 ],
             ),
         ),

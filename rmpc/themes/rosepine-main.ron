@@ -77,68 +77,53 @@
         ),
     ],
     song_table_format: [
-        (
-            prop: (
-                kind: Property(Artist),
-                style: (fg: "#e0def4"),
-                default: (
-                    kind: Text("Unknown"),
-                    style: (fg: "#e0def4"),
-                ),
-            ),
-            label_prop: (
-                kind: Text("Artist"),
-                    style: (fg: "#e0def4"),
-                ),
-                width: "20%",
-            ),
-            (
-                prop: (
-                    kind: Property(Title),
-                    style: (fg: "#e0def4"),
-                    default: (
-                        kind: Text("Unknown"),
-                        style: (fg: "#e0def4"),
-                    ),
-                ),
-                label_prop: (
-                    kind: Text("Title"),
-                    style: (fg: "#e0def4"),
-                ),
-                width: "35%",
-            ),
-            (
-                prop: (
-                    kind: Property(Album),
-                    style: (fg: "#e0def4"),
-                    default: (
-                        kind: Text("Unknown Album"),
-                        style: (fg: "#e0def4"),
-                    ),
-                ),
-                label_prop: (
-                    kind: Text("Album"),
-                    style: (fg: "#e0def4"),
-                ),
-                width: "30%",
-            ),
-            (
-                prop: (
-                    kind: Property(Duration),
-                    style: (fg: "#e0def4"),
-                    default: (
-                        kind: Text("-"),
-                        style: (fg: "#e0def4"),
-                    ),
-                ),
-                label_prop: (
-                    kind: Text("Duration"),
-                    style: (fg: "#e0def4"),
-                ),
-                width: "15%",
-                alignment: Right,
-            ),
-        ],
+		(
+			prop: (
+				kind: Property(Artist),
+				style: (fg: "#e0def4"),
+				default: (
+					kind: Text("Unknown"),
+					style: (fg: "#e0def4"),
+				),
+			),
+			label_prop: (
+				kind: Text("Artist"),
+					style: (fg: "#e0def4"),
+				),
+				width: "20%",
+		),
+		(
+			prop: (
+				kind: Property(Title),
+				style: (fg: "#e0def4"),
+				default: (
+					kind: Text("Unknown"),
+					style: (fg: "#e0def4"),
+				),
+			),
+			label_prop: (
+				kind: Text("Title"),
+				style: (fg: "#e0def4"),
+			),
+			width: "65%",
+		),
+		(
+			prop: (
+				kind: Property(Duration),
+				style: (fg: "#e0def4"),
+				default: (
+					kind: Text("-"),
+					style: (fg: "#e0def4"),
+				),
+			),
+			label_prop: (
+				kind: Text("Duration"),
+				style: (fg: "#e0def4"),
+			),
+			width: "15%",
+			alignment: Right,
+		),
+	],
 
     layout: Split(
             direction: Vertical,
