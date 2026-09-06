@@ -4,7 +4,7 @@
 (
     address: "127.0.0.1:6600",
     password: None,
-    theme: None,
+    theme: Some("rosepine-main"),
     cache_dir: Some("~/Music/Youtube"),
     on_song_change: None,
     volume_step: 5,
@@ -80,13 +80,14 @@
             "gt":         NextTab,
             "<S-Tab>":    PreviousTab,
             "gT":         PreviousTab,
+            "0":          SwitchToTab("Queue"),
             "1":          SwitchToTab("Queue"),
-            "2":          SwitchToTab("Directories"),
-            "3":          SwitchToTab("Artists"),
-            "4":          SwitchToTab("Album Artists"),
-            "5":          SwitchToTab("Albums"),
-            "6":          SwitchToTab("Playlists"),
-            "7":          SwitchToTab("Search"),
+            "2":          SwitchToTab("Search"),
+            "3":          SwitchToTab("Directories"),
+            "4":          SwitchToTab("Playlists"),
+            "5":          SwitchToTab("Artists"),
+            "6":          SwitchToTab("Album Artists"),
+            "7":          SwitchToTab("Albums"),
             "<C-u>":      Update,
             "<C-U>":      Rescan,
             "R":          AddRandom,
@@ -178,17 +179,7 @@
                             panes: [
                                 (
                                     size: "100%",
-                                    borders: "LEFT | RIGHT | TOP",
-                                    border_symbols: Rounded,
                                     pane: Pane(AlbumArt)
-                                ),
-                                (
-                                    size: "7",
-                                    borders: "ALL",
-                                    border_symbols: Inherited(parent: Rounded, top_left: "├", top_right: "┤",),
-                                    border_title: [(kind: Text(" Lyrics "))],
-                                    border_title_alignment: Right,
-                                    pane: Pane(Lyrics)
                                 ),
                             ],
                         ),
@@ -199,9 +190,8 @@
                             direction: Vertical,
                             panes: [
                                 (
-                                    size: "3",
-                                    borders: "ALL",
-                                    border_symbols: Inherited(parent: Rounded, bottom_left: "├", bottom_right: "┤",),
+                                    size: "2",
+                                    borders: "BOTTOM",
                                     pane: Split(
                                         direction: Horizontal,
                                         panes: [
@@ -218,8 +208,6 @@
                                 ),
                                 (
                                     size: "100%",
-                                    borders: "LEFT | RIGHT | BOTTOM",
-                                    border_symbols: Rounded,
                                     pane: Split(
                                         direction: Horizontal,
                                         panes: [
@@ -245,56 +233,6 @@
             ),
         ),
         (
-            name: "Directories",
-            borders: "ALL",
-            border_symbols: Rounded,
-            pane: Split(
-                size: "100%",
-                direction: Vertical,
-                panes: [(pane: Pane(Directories), size: "100%", borders: "ALL", border_symbols: Rounded)],
-            )
-        ),
-        (
-            name: "Artists",
-            borders: "ALL",
-            border_symbols: Rounded,
-            pane: Split(
-                size: "100%",
-                direction: Vertical,
-                panes: [(pane: Pane(Artists), size: "100%", borders: "ALL", border_symbols: Rounded)],
-            )
-        ),
-        (
-            name: "Album Artists",
-            borders: "ALL",
-            border_symbols: Rounded,
-            pane: Split(
-                size: "100%",
-                direction: Vertical,
-                panes: [(pane: Pane(AlbumArtists), size: "100%", borders: "ALL", border_symbols: Rounded)],
-            )
-        ),
-        (
-            name: "Albums",
-            borders: "ALL",
-            border_symbols: Rounded,
-            pane: Split(
-                size: "100%",
-                direction: Vertical,
-                panes: [(pane: Pane(Albums), size: "100%", borders: "ALL", border_symbols: Rounded)],
-            )
-        ),
-        (
-            name: "Playlists",
-            borders: "ALL",
-            border_symbols: Rounded,
-            pane: Split(
-                size: "100%",
-                direction: Vertical,
-                panes: [(pane: Pane(Playlists), size: "100%", borders: "ALL", border_symbols: Rounded)],
-            )
-        ),
-        (
             name: "Search",
             borders: "ALL",
             border_symbols: Rounded,
@@ -304,5 +242,196 @@
                 panes: [(pane: Pane(Search), size: "100%", borders: "ALL", border_symbols: Rounded)],
             )
         ),
+        (
+            name: "Directories",
+            borders: "ALL",
+            border_symbols: Rounded,
+            pane: Split(
+                size: "100%",
+                direction: Vertical,
+                panes: [(pane: Pane(Directories), size: "100%", borders: "NONE", border_symbols: Rounded)],
+            )
+        ),
+        (
+            name: "Playlists",
+            borders: "ALL",
+            border_symbols: Rounded,
+            pane: Split(
+                size: "100%",
+                direction: Vertical,
+                panes: [(pane: Pane(Playlists), size: "100%", borders: "NONE", border_symbols: Rounded)],
+            )
+        ),
+    //    (
+    //        name: "Artists",
+    //        borders: "ALL",
+    //        border_symbols: Rounded,
+    //        pane: Split(
+    //            size: "100%",
+    //            direction: Vertical,
+    //            panes: [(pane: Pane(Artists), size: "100%", borders: "NONE", border_symbols: Rounded)],
+    //        )
+    //    ),
+    //    (
+    //        name: "Album Artists",
+    //        borders: "ALL",
+    //        border_symbols: Rounded,
+    //        pane: Split(
+    //            size: "100%",
+    //            direction: Vertical,
+    //            panes: [(pane: Pane(AlbumArtists), size: "100%", borders: "NONE", border_symbols: Rounded)],
+    //        )
+    //    ),
+    //    (
+    //        name: "Albums",
+    //        borders: "ALL",
+    //        border_symbols: Rounded,
+    //        pane: Split(
+    //            size: "100%",
+    //            direction: Vertical,
+    //            panes: [(pane: Pane(Albums), size: "100%", borders: "NONE", border_symbols: Rounded)],
+    //        )
+    //    ),
+
     ],
+    // tabs: [
+    //     (
+    //         name: "Queue",
+    //         pane: Split(
+    //             direction: Horizontal,
+    //             panes: [
+    //                 (
+    //                     size: "35%",
+    //                     pane: Split(
+    //                         direction: Vertical,
+    //                         panes: [
+    //                             (
+    //                                 size: "100%",
+    //                                 borders: "LEFT | RIGHT | TOP",
+    //                                 border_symbols: Rounded,
+    //                                 pane: Pane(AlbumArt)
+    //                             ),
+    //                             (
+    //                                 size: "7",
+    //                                 borders: "ALL",
+    //                                 border_symbols: Inherited(parent: Rounded, top_left: "├", top_right: "┤",),
+    //                                 border_title: [(kind: Text(" Lyrics "))],
+    //                                 border_title_alignment: Right,
+    //                                 pane: Pane(Lyrics)
+    //                             ),
+    //                         ],
+    //                     ),
+    //                 ), 
+    //                 (
+    //                     size: "65%",
+    //                     pane: Split(
+    //                         direction: Vertical,
+    //                         panes: [
+    //                             (
+    //                                 size: "3",
+    //                                 borders: "ALL",
+    //                                 border_symbols: Inherited(parent: Rounded, bottom_left: "├", bottom_right: "┤",),
+    //                                 pane: Split(
+    //                                     direction: Horizontal,
+    //                                     panes: [
+    //                                         (
+    //                                             size: "1",
+    //                                             pane: Pane(Empty())
+    //                                         ),
+    //                                         (
+    //                                             size: "100%",
+    //                                             pane: Pane(QueueHeader())
+    //                                         ),
+    //                                     ]
+    //                                 )
+    //                             ),
+    //                             (
+    //                                 size: "100%",
+    //                                 borders: "LEFT | RIGHT | BOTTOM",
+    //                                 border_symbols: Rounded,
+    //                                 pane: Split(
+    //                                     direction: Horizontal,
+    //                                     panes: [
+    //                                         (
+    //                                             size: "1",
+    //                                             pane: Pane(Empty())
+    //                                         ),
+    //                                         (
+    //                                             size: "50%",
+    //                                             pane: Pane(Queue)
+    //                                         ),
+    //                                         (
+    //                                             size: "50%",
+    //                                             pane: Pane(Cava)
+    //                                         ),
+    //                                     ]
+    //                                 )
+    //                             ),
+    //                         ],
+    //                     )
+    //                 ),
+    //             ],
+    //         ),
+    //     ),
+    //     (
+    //         name: "Search",
+    //         borders: "ALL",
+    //         border_symbols: Rounded,
+    //         pane: Split(
+    //             size: "100%",
+    //             direction: Vertical,
+    //             panes: [(pane: Pane(Search), size: "100%", borders: "ALL", border_symbols: Rounded)],
+    //         )
+    //     ),
+    //     (
+    //         name: "Directories",
+    //         borders: "ALL",
+    //         border_symbols: Rounded,
+    //         pane: Split(
+    //             size: "100%",
+    //             direction: Vertical,
+    //             panes: [(pane: Pane(Directories), size: "100%", borders: "ALL", border_symbols: Rounded)],
+    //         )
+    //     ),
+    //     (
+    //         name: "Playlists",
+    //         borders: "ALL",
+    //         border_symbols: Rounded,
+    //         pane: Split(
+    //             size: "100%",
+    //             direction: Vertical,
+    //             panes: [(pane: Pane(Playlists), size: "100%", borders: "ALL", border_symbols: Rounded)],
+    //         )
+    //     ),
+    //     // (
+    //     //     name: "Artists",
+    //     //     borders: "ALL",
+    //     //     border_symbols: Rounded,
+    //     //     pane: Split(
+    //     //         size: "100%",
+    //     //         direction: Vertical,
+    //     //         panes: [(pane: Pane(Artists), size: "100%", borders: "ALL", border_symbols: Rounded)],
+    //     //     )
+    //     // ),
+    //     // (
+    //     //     name: "Album Artists",
+    //     //     borders: "ALL",
+    //     //     border_symbols: Rounded,
+    //     //     pane: Split(
+    //     //         size: "100%",
+    //     //         direction: Vertical,
+    //     //         panes: [(pane: Pane(AlbumArtists), size: "100%", borders: "ALL", border_symbols: Rounded)],
+    //     //     )
+    //     // ),
+    //     // (
+    //     //     name: "Albums",
+    //     //     borders: "ALL",
+    //     //     border_symbols: Rounded,
+    //     //     pane: Split(
+    //     //         size: "100%",
+    //     //         direction: Vertical,
+    //     //         panes: [(pane: Pane(Albums), size: "100%", borders: "ALL", border_symbols: Rounded)],
+    //     //     )
+    //     // ),
+    // ],
 )
