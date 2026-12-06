@@ -41,13 +41,27 @@ vim.keymap.set("n", "gd", vim.lsp.buf.definition)
 vim.keymap.set("n", "gD", vim.lsp.buf.declaration)
 vim.keymap.set("n", "gi", vim.lsp.buf.implementation)
 vim.keymap.set("n", "K", ":Lspsaga hover_doc<CR>", { noremap = true, silent = true })
-vim.keymap.set("n", "gk", ":Lspsaga diagnostic_jump_prev<CR>", { noremap = true, silent = true })
-vim.keymap.set("n", "gj", ":Lspsaga diagnostic_jump_next<CR>", { noremap = true, silent = true })
 vim.keymap.set("n", "gf", function()
 	vim.lsp.buf.format({ async = true })
 end)
-vim.keymap.set("n", "gF", ":Lspsaga finder<CR>")
+-- Jump to previous error diagnostic
+vim.keymap.set("n", "gk", function()
+	require("lspsaga.diagnostic"):goto_prev({ severity = vim.diagnostic.severity.ERROR, noremap = true, silent = true })
+end, { desc = "Prev Error Diagnostic" })
+
+-- Jump to next error diagnostic
+vim.keymap.set("n", "gj", function()
+	require("lspsaga.diagnostic"):goto_next({ severity = vim.diagnostic.severity.ERROR, noremap = true, silent = true })
+end, { desc = "Next Error Diagnostic" })
+
+vim.keymap.set("n", "gK", ":Lspsaga diagnostic_jump_prev<CR>", { noremap = true, silent = true })
+vim.keymap.set("n", "gJ", ":Lspsaga diagnostic_jump_next<CR>", { noremap = true, silent = true })
+
 vim.keymap.set("n", "gn", ":Lspsaga rename<CR>")
 vim.keymap.set("n", "ga", ":Lspsaga code_action<CR>")
 vim.keymap.set("n", "gs", ":Lspsaga signature_help<CR>")
 vim.keymap.set("n", "gb", ":Lspsaga show_workspace_diagnostics<CR>")
+
+-- jumplists
+-- vim.keymap.set("n", "}", "<cmd>keepjumps normal! }<CR>", { silent = true })
+-- vim.keymap.set("n", "{", "<cmd>keepjumps normal! {<CR>", { silent = true })
