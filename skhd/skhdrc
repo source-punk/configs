@@ -1,0 +1,5 @@
+
+cmd - 6  : rmpc seek 0
+cmd - 7  : rmpc prev
+cmd - 8  : rmpc togglepause
+cmd - 9  : rmpc next
